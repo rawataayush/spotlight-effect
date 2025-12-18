@@ -1,17 +1,38 @@
+:root{
+    --x: 50px;
+    --y: 50px;
+}
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+html, body{
     height: 100%;
     width: 100%;
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
 }
 
 main{
     height: 100%;
     width: 100%;
-    background-color: #000;
+    position: relative;
+
+    .box{
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        z-index: 2;
+        background: radial-gradient(100px at var(--x) var(--y), transparent, #000000f3);
+    }
+
+    video{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: absolute;
+    }
 }
