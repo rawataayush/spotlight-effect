@@ -28,7 +28,7 @@ main .box {
   z-index: 2;
   background: radial-gradient(100px at var(--x) var(--y), transparent, rgba(0, 0, 0, 0.9529411765));
 }
-main video {
+main img {
   height: 100%;
   width: 100%;
   -o-object-fit: cover;
